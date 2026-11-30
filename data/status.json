@@ -1,32 +1,32 @@
 {
- "updated_at": "2026-11-29T10:32+09:00",
+ "updated_at": "2026-11-30T10:46+09:00",
  "sources": {
   "restaurant": {
    "name": "일반음식점",
    "ok": true,
    "fetched": 18570,
    "temporary_skipped": 95,
-   "seconds": 850.9
+   "seconds": 1186.1
   },
   "rest": {
    "name": "휴게음식점(카페·편의점)",
    "ok": true,
    "fetched": 4302,
    "temporary_skipped": 391,
-   "seconds": 192.7
+   "seconds": 235.2
   },
   "bakery": {
    "name": "제과점",
    "ok": true,
    "fetched": 517,
    "temporary_skipped": 42,
-   "seconds": 73.5
+   "seconds": 73.3
   },
   "semas": {
    "name": "상가정보(소상공인)",
    "ok": true,
    "fetched": 20601,
-   "seconds": 15.4
+   "seconds": 25.9
   },
   "bjd": {
    "name": "법정동 경계(브이월드)",
