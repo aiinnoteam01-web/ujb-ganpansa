@@ -1,37 +1,37 @@
 {
- "updated_at": "2026-12-08T20:03+09:00",
+ "updated_at": "2026-12-09T20:11+09:00",
  "sources": {
   "restaurant": {
    "name": "일반음식점",
    "ok": true,
-   "fetched": 18574,
-   "temporary_skipped": 95,
-   "seconds": 602.3
+   "fetched": 18577,
+   "temporary_skipped": 96,
+   "seconds": 125.3
   },
   "rest": {
    "name": "휴게음식점(카페·편의점)",
    "ok": true,
    "fetched": 4307,
-   "temporary_skipped": 393,
-   "seconds": 68.3
+   "temporary_skipped": 395,
+   "seconds": 26.9
   },
   "bakery": {
    "name": "제과점",
    "ok": true,
    "fetched": 517,
    "temporary_skipped": 42,
-   "seconds": 3.2
+   "seconds": 2.0
   },
   "semas": {
    "name": "상가정보(소상공인)",
    "ok": true,
    "fetched": 20601,
-   "seconds": 30.4
+   "seconds": 24.1
   },
   "bjd": {
    "name": "법정동 경계(브이월드)",
    "ok": false,
-   "error": "_from_data_api: 502 Server Error: Bad Gateway for url: https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_ / _from_wfs: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "error": "_from_data_api: 502 Server Error: Bad Gateway for url: https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_ / _from_wfs: 502 Server Error: Bad Gateway for url: https://api.vworld.kr/req/wfs?SERVICE=WFS&REQUEST=GetFeature&VERSION=1.",
    "kept": 0
   }
  }
